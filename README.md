@@ -10,7 +10,7 @@
   <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/Open%20Source-OSI%20approved%20license-3DA639?logo=opensourceinitiative&logoColor=white" alt="Open Source: OSI-approved MIT license"></a>
   <a href="PRIVACY.md"><img src="https://img.shields.io/badge/privacy-no%20tracking%20%C2%B7%20no%20telemetry-7c5cfc" alt="Privacy: no tracking, no telemetry"></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/maumoya/name-clearance"><img src="https://api.scorecard.dev/projects/github.com/maumoya/name-clearance/badge" alt="OpenSSF Scorecard"></a>
-  <!-- TODO (owner, after the project is registered at bestpractices.dev): add the OpenSSF Best Practices badge here. -->
+  <a href="https://www.bestpractices.dev/projects/18459"><img src="https://www.bestpractices.dev/projects/18459/badge" alt="OpenSSF Best Practices"></a>
 </p>
 
 # Name Clearance
