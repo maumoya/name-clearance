@@ -58,5 +58,20 @@
   "value": "45",
   "source": "trigger test of the first version (trigger_test.sh), 45 runs",
   "date": "2026-12-21"
+ },
+ "trigger_recall": {
+  "value": "0.80",
+  "source": "skill-forger-e2e trigger_test.sh . --yes (16 queries x 3 runs)",
+  "date": "2026-12-21"
+ },
+ "trigger_false": {
+  "value": "0.00",
+  "source": "skill-forger-e2e trigger_test.sh . --yes (16 queries x 3 runs)",
+  "date": "2026-12-21"
+ },
+ "trigger_runs": {
+  "value": "48",
+  "source": "skill-forger-e2e trigger_test.sh . --yes (16 queries x 3 runs)",
+  "date": "2026-12-21"
  }
 }

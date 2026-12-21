@@ -123,6 +123,7 @@ shown as "nothing found". The whole design aims at zero of those.
 | Sound-alike and look-alike spellings | labeled pairs (for example Kwik / Quick, rn / m, 0 / o) | <!--fact:pairs_right-->27<!--/fact--> of <!--fact:pairs_total-->27<!--/fact--> pairs right |
 | Unit tests | `python3 -m unittest`, no network | <!--fact:unit_tests-->69<!--/fact--> pass |
 | Trigger test, first version | does the skill load on the right requests and stay out of the wrong ones | recall <!--fact:trigger_recall_v1-->0.89<!--/fact-->, false-trigger rate <!--fact:trigger_false_v1-->0.00<!--/fact-->, over <!--fact:trigger_runs_v1-->45<!--/fact--> runs |
+| Trigger test, this version | the same 16 requests, 3 runs each | recall <!--fact:trigger_recall-->0.80<!--/fact-->, false-trigger rate <!--fact:trigger_false-->0.00<!--/fact-->, over <!--fact:trigger_runs-->48<!--/fact--> runs. All plain-language requests loaded the skill (8 of 8); the 2 misses are the typed `/name-clearance` command in a one-shot run |
 
 Run the first five rows yourself, free and offline:
 
@@ -133,13 +134,29 @@ python3 skills/name-clearance/scripts/replay_bench.py
 
 What these numbers do not show: the bench replays recorded bad answers, it does not test live lookups; the pairs
 and the bad answers are a fixed list, not every case; and none of it measures how often a real screen misses a
-real conflict. The trigger test is from the first version, before its description changed.
+real conflict.
 
-<!-- TODO (owner, billed model runs): trigger test of this version. Run skill-forger-e2e's trigger_test.sh . --yes,
-     then add a row "Trigger test, this version" with recall, false-trigger rate and run count, and add the three
-     values to launch/facts.json. -->
-<!-- TODO (owner, billed model runs): with-vs-without bench of this version. Run skill-forger-e2e's bench.sh . --yes
-     and paste its dated block here (runs passed and score, with and without the skill, per case). -->
+### With and without the skill
+
+Method: `bench.sh` ran `claude plugin eval` on 4 cases, 3 runs each, with the skill and without it
+(claude 2.1.353). Score is the share of graders passed per run; a run passes when every grader passes.
+
+| | With the skill | Without | Change |
+|---|---:|---:|---:|
+| Runs passed | 92% | 25% | +67 pts |
+| Score (mean ± sd) | 0.97 ± 0.09 | 0.67 ± 0.24 | +0.30 |
+| Spend per run (USD) | 0.587 | 0.39 | +50% |
+| Time per run (s) | 87 | 57 | +52% |
+| Turns per run | 16.5 | 8.3 | |
+
+| Case | Passed with | Passed without |
+|---|---:|---:|
+| plan-scores-needs | 3/3 | 0/3 |
+| refuses-to-register | 3/3 | 3/3 |
+| taken-name-is-red | 3/3 | 0/3 |
+| unknown-is-not-free | 2/3 | 0/3 |
+
+The bench is small: 4 cases, 3 runs each. Lookups in the test sandbox fall back to web search when a registry host is blocked.
 
 ## How it is tested
 
