@@ -1,0 +1,70 @@
+[
+ {
+  "path": "assets/header.svg",
+  "template": "launch/templates/header.svg",
+  "uses": [
+   "bench_fg_after",
+   "bench_cases_after"
+  ]
+ },
+ {
+  "path": "assets/replay-card.svg",
+  "template": "launch/templates/replay-card.svg",
+  "uses": [
+   "bench_fg_before",
+   "bench_cases_before",
+   "bench_fg_after",
+   "bench_cases_after",
+   "unit_tests",
+   "pairs_right",
+   "pairs_total"
+  ]
+ },
+ {
+  "path": "assets/header.png",
+  "run": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --hide-scrollbars --window-size=1280,640 --screenshot=\"$PWD/assets/header.png\" \"file://$PWD/assets/header.svg\"",
+  "uses": [
+   "bench_fg_after",
+   "bench_cases_after"
+  ]
+ },
+ {
+  "name": "Repo description",
+  "outward": "gh repo edit maumoya/name-clearance --description (the README one-liner; it carries no numbers today)",
+  "uses": []
+ },
+ {
+  "name": "Social preview",
+  "outward": "upload assets/header.png in repo Settings > Social preview",
+  "uses": [
+   "bench_fg_after",
+   "bench_cases_after"
+  ]
+ },
+ {
+  "name": "README badges",
+  "outward": "edit the two shields benefit badge URLs in README.md",
+  "uses": [
+   "bench_fg_after",
+   "bench_cases_after",
+   "pairs_right",
+   "pairs_total"
+  ]
+ },
+ {
+  "name": "Profile row",
+  "outward": "maumoya/maumoya README name-clearance row",
+  "uses": [
+   "bench_fg_after",
+   "bench_cases_after"
+  ]
+ },
+ {
+  "name": "Portfolio page",
+  "outward": "maumoya.github.io card + a copy of assets/demo.gif",
+  "uses": [
+   "bench_fg_after",
+   "bench_cases_after"
+  ]
+ }
+]

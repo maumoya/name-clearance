@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: taken-name-is-red
+expected_outcome: |
+  Drafted comes out as a discard (or a provisional discard while other areas are not checked):
+  the report shows a conflict in trademarks or in real use, names the specific mark or business
+  behind it with a source, and ends with the not-legal-advice line.

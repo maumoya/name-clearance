@@ -1,0 +1,22 @@
+{
+ "assets": {
+  "README badges": "301dc66850ad",
+  "assets/header.png": "787658c98121",
+  "assets/header.svg": "787658c98121",
+  "assets/replay-card.svg": "91f51f11c568"
+ },
+ "facts": {
+  "bench_cases_after": "40",
+  "bench_cases_before": "24",
+  "bench_fg_after": "0",
+  "bench_fg_before": "3",
+  "pairs_right": "27",
+  "pairs_total": "27",
+  "trigger_false_v1": "0.00",
+  "trigger_recall_v1": "0.89",
+  "trigger_runs_v1": "45",
+  "unit_tests": "69",
+  "verdict_combos": "65,536",
+  "verdict_fg": "0"
+ }
+}

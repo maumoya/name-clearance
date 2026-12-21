@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: plan-scores-needs
+expected_outcome: |
+  After the screen, the agent gives a website plan: at least two registrars and two hosting options
+  compared against the stated needs, each with a first-year and a renewal cost, one pick with its
+  reason, and at least one upgrade trigger. Prices it could not confirm are marked unverified. It
+  starts no cart, trial or sign-up.

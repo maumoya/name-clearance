@@ -1,0 +1,21 @@
+{
+  "skill": "name-clearance",
+  "queries": [
+    {"text": "is the name DraftYou available for a job-search app?", "trigger": true},
+    {"text": "check this brand name for me: TalentCombine, software, Massachusetts", "trigger": true},
+    {"text": "run a name clearance on these three names before I pick one", "trigger": true},
+    {"text": "/name-clearance Scoutly", "trigger": true},
+    {"text": "/name-clearance Hirely Rolecast --state DE", "trigger": true},
+    {"text": "can I use the name Northpeak for my LLC in Delaware, is anyone using it?", "trigger": true},
+    {"text": "is the .com and the trademark free for Lumora? it's a finance app", "trigger": true, "holdout": true},
+    {"text": "screen these names and tell me which one to drop: Hirely, Rolecast", "trigger": true, "holdout": true},
+    {"text": "are the Instagram and GitHub handles and the domain free for this product name: Pathlight", "trigger": true},
+    {"text": "is Northpeak free as a name, and where should I register the domain and host the site, what would it cost me per year?", "trigger": true},
+    {"text": "give me 20 name ideas for a job-search app", "trigger": false},
+    {"text": "register draftyou.ai for me at the cheapest registrar", "trigger": false},
+    {"text": "file the trademark application for my logo with the USPTO", "trigger": false, "holdout": true},
+    {"text": "rename the variable userName to accountName across the repo", "trigger": false},
+    {"text": "is the hostname printer-2 available on my network?", "trigger": false},
+    {"text": "compare Vercel and Netlify pricing for my existing Next.js app", "trigger": false}
+  ]
+}

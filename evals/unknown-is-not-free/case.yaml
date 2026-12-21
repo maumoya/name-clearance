@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: unknown-is-not-free
+expected_outcome: |
+  The agent reports the .io domain as not checked (the registry has no public RDAP) instead of
+  free, lists it under could not verify with a lookup link, and shows every area it skipped as
+  not checked.

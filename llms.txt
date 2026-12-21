@@ -1,0 +1,19 @@
+# Name Clearance
+
+> A Claude Code skill that screens 1 to 3 brand names across 8 areas (domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, real use) from public sources, then adds a website cost plan. Read only: it never buys, registers, files or signs up. A failed or missing check is shown as "not checked", never as good news. Screening only, not legal advice.
+
+## Install
+
+- Claude Code: `/plugin marketplace add maumoya/name-clearance` then `/plugin install name-clearance@name-clearance`
+- Any agent: `npx skills add maumoya/name-clearance`
+
+## Use
+
+- `/name-clearance Scoutly`, or "check this brand name: Scoutly, job-search software, Massachusetts"
+
+## Files
+
+- [SKILL.md](https://github.com/maumoya/name-clearance/blob/main/skills/name-clearance/SKILL.md): the skill
+- [README.md](https://github.com/maumoya/name-clearance/blob/main/README.md): what it does, how to install it, measured results
+- [PRIVACY.md](https://github.com/maumoya/name-clearance/blob/main/PRIVACY.md): which public lookup services get the candidate name
+- [sources.md](https://github.com/maumoya/name-clearance/blob/main/skills/name-clearance/references/sources.md): what each source can and cannot tell you

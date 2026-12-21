@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img" aria-label="Replay bench: {{bench_fg_after}} false greens in {{bench_cases_after}} cases, down from {{bench_fg_before}} in {{bench_cases_before}} cases for the first version">
+  <rect x="1" y="1" width="758" height="238" rx="14" fill="#0d1117" stroke="#2da44e" stroke-width="2"/>
+  <text x="150" y="128" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="120" font-weight="800" fill="#2da44e">{{bench_fg_after}}</text>
+  <text x="150" y="166" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">false greens</text>
+  <text x="150" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">in {{bench_cases_after}} replay cases</text>
+  <text x="310" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">First version: {{bench_fg_before}} false greens in {{bench_cases_before}} cases</text>
+  <rect x="310" y="60" width="11" height="11" rx="2" fill="#f85149"/>
+  <rect x="325" y="60" width="11" height="11" rx="2" fill="#f85149"/>
+  <rect x="340" y="60" width="11" height="11" rx="2" fill="#f85149"/>
+  <rect x="355" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="370" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="385" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="400" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="415" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="430" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="445" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="460" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="475" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="490" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="505" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="520" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="535" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="550" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="565" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="580" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="595" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="610" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="625" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="640" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="655" y="60" width="11" height="11" rx="2" fill="#2da44e"/>
+  <text x="310" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">This version: {{bench_fg_after}} false greens in {{bench_cases_after}} cases</text>
+  <rect x="310" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="325" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="340" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="355" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="370" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="385" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="400" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="415" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="430" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="445" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="460" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="475" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="490" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="505" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="520" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="535" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="550" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="565" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="580" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="595" y="130" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="310" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="325" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="340" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="355" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="370" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="385" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="400" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="415" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="430" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="445" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="460" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="475" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="490" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="505" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="520" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="535" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="550" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="565" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="580" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <rect x="595" y="145" width="11" height="11" rx="2" fill="#2da44e"/>
+  <text x="310" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">{{unit_tests}} unit tests pass, no network. {{pairs_right}} of {{pairs_total}} look-alike pairs right.</text>
+  <text x="310" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Recorded answers, not live lookups. Screening only, not legal advice.</text>
+</svg>

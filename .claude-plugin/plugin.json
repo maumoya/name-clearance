@@ -1,0 +1,13 @@
+{
+  "name": "name-clearance",
+  "version": "0.1.0",
+  "description": "Screens 1 to 3 brand names across domains, company names, trademarks, handles and real use. Read only. A failed or missing check is never shown as good news. Screening only, not legal advice.",
+  "author": {
+    "name": "Mauricio Alonso Moya Tapia",
+    "url": "https://github.com/maumoya"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/maumoya/name-clearance",
+  "repository": "https://github.com/maumoya/name-clearance",
+  "keywords": ["claude-code", "claude-skill", "agent-skills", "brand-name", "trademark", "domain", "naming"]
+}
